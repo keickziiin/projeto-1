@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <br>
+    <a href="pagina.html" class="botaoNav">Voltar</a> <br>
+</head>
+<style>
+    .botaoNav {
+        background-color: rgb(0, 0, 0);
+        text-align: auto;
+        width: auto;
+        cursor: pointer;
+        display: inline;
+        margin: 0px 5px;
+        padding: 10px 10px;
+        color: rgb(97, 97, 189);
+        font-size: 20px;
+        border-radius: 12%;
+        border: 2px solid #e44f4fb2;
+        transition-duration: 0.4s;
+        text-decoration: none;
+        float: center;
+        /*NN sei p q serve*/
+    }
+
+    .calculadora {
+        background-color: rgba(168, 77, 77, 0.466);
+        padding: 10px 10px;
+        margin: 30px 20px;
+        text-align: center;
+        margin: auto;
+        border-radius: 12px;
+        font-size: 20px;
+        width: auto;
+        /* height serve p definir tamanho*/
+
+
+    }
+
+    .calcular {
+        background-color: black;
+        cursor: pointer;
+        font-size: 20px;
+    }
+</style>
+
+<body>
+    <div class="calculadora" id="calculadora">
+        <form autocomplete="off">
+            <label for="NumeUm" name="numero1">Digite um numero</label>
+            <input type="number" placeholder="Primeiro numero" id="numeroUm" required><br>
+            <label for="NumeDois">Digite um numero</label>
+            <input type="number" placeholder="Segundo numero" id="numeroDois" required><br>
+            <label>Escolha operação:</label>
+            <select id="operacao">
+                <option value="somar">+</option>
+                <option value="subtrair">-</option>
+                <option value="dividir">÷</option>
+                <option value="multipli">x</option>
+            </select><br><br>
+            <button class="calcular">calcular</button><br>
+            <p>Seu resultado é:<span id="resultado"></span></p>
+        </form>
+    </div>
+</body>
+<script src="/javascript/calculadora.js" defer></script>
+<!--Defer: usado p indicar ao navegador que deve ser carregado todo o html antes do javascript-->
+
+</html>
