@@ -53,4 +53,4 @@ document.querySelector('#resultado').textContent = resultado;
 });
 
 
-// erro cometido: transformei a constante em numero, porem ate as letras estao em number 
+// erro cometido: transformei a const em numero, porem ate as letras estao em number 
